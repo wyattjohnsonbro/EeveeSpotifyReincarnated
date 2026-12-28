@@ -29,7 +29,7 @@ env:
 
 jobs:
   inject:
-    runs-on: macos-15
+    runs-on: macos-14
     permissions:
       contents: write
     steps:
